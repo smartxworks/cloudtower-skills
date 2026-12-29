@@ -9,5 +9,6 @@
 | `url` | string | Yes |  |
 | `name` | string | Yes |  |
 | `description` | string | No |  |
-| `cluster` | [ClusterWhereInput](ClusterWhereInput.md) | Yes |  |
+| `datastore` | any | No |  |
+| `cluster` | [ClusterWhereInput](ClusterWhereInput.md) | No |  |
 

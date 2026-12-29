@@ -6,6 +6,7 @@
 
 | Field | Type | Required | Description |
 |-------|------|----------|-------------|
+| `bundle_type` | string | No |  |
 | `expire_date` | string | Yes |  |
 | `id` | string | Yes |  |
 | `license_serial` | string | Yes |  |

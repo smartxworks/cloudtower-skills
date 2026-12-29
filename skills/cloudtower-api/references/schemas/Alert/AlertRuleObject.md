@@ -6,6 +6,7 @@
 
 - `BRICK`
 - `CLUSTER`
+- `DATASTORE`
 - `DISK`
 - `DISK_POOL`
 - `HYPERVISOR`

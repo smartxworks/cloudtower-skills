@@ -8,4 +8,5 @@
 |-------|------|----------|-------------|
 | `id` | string | Yes |  |
 | `name` | string | Yes |  |
+| `path` | string | No |  |
 

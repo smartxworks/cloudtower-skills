@@ -200,9 +200,6 @@
 | `replication_restore_points_every` | any | No |  |
 | `replication_restore_points_none` | any | No |  |
 | `replication_restore_points_some` | any | No |  |
-| `replication_target_executions_every` | any | No |  |
-| `replication_target_executions_none` | any | No |  |
-| `replication_target_executions_some` | any | No |  |
 | `resiliency_type` | any | No |  |
 | `resiliency_type_in` | ResiliencyType[] | No |  |
 | `resiliency_type_not` | any | No |  |

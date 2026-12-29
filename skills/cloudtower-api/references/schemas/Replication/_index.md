@@ -1,6 +1,6 @@
 # Replication Schemas
 
-17 schemas in this group.
+18 schemas in this group.
 
 | Schema | Type | Description |
 |--------|------|-------------|
@@ -8,6 +8,7 @@
 | [ReplicationFailbackTargetExecutionWhereInput](ReplicationFailbackTargetExecutionWhereInput.md) | object |  |
 | [ReplicationServiceWhereInput](ReplicationServiceWhereInput.md) | object |  |
 | [ReplicationFailoverTargetExecutionWhereInput](ReplicationFailoverTargetExecutionWhereInput.md) | object |  |
+| [ReplicationMethod](ReplicationMethod.md) | enum |  |
 | [ReplicationTargetExecutionWhereInput](ReplicationTargetExecutionWhereInput.md) | object |  |
 | [ReplicationTargetExecutionCreation](ReplicationTargetExecutionCreation.md) | enum |  |
 | [ReplicationPlanExecutionWhereInput](ReplicationPlanExecutionWhereInput.md) | object |  |

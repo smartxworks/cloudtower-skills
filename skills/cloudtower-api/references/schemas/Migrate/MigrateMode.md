@@ -1,0 +1,9 @@
+# MigrateMode
+
+**Type:** enum
+
+## Values
+
+- `CHANGE_COMPUTE_RESOURCE_AND_STORAGE`
+- `CHANGE_COMPUTE_RESOURCE_ONLY`
+- `CHANGE_STORAGE_ONLY`

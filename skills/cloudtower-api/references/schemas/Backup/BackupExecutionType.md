@@ -6,3 +6,4 @@
 
 - `FULL`
 - `INCREMENTAL`
+- `SYNTHETIC_FULL`

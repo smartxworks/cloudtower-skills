@@ -30,6 +30,8 @@
 - `local_id_DESC`
 - `name_ASC`
 - `name_DESC`
+- `provision_policy_ASC`
+- `provision_policy_DESC`
 - `resident_in_cache_ASC`
 - `resident_in_cache_DESC`
 - `shared_size_ASC`

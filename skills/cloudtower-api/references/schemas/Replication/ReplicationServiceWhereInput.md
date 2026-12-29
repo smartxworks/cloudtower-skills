@@ -138,6 +138,9 @@
 | `retry_interval_lte` | integer (int32) | No |  |
 | `retry_interval_not` | integer (int32) | No |  |
 | `retry_interval_not_in` | integer[] | No |  |
+| `sync_replication_plans_every` | any | No |  |
+| `sync_replication_plans_none` | any | No |  |
+| `sync_replication_plans_some` | any | No |  |
 | `updatedAt` | string | No |  |
 | `updatedAt_gt` | string | No |  |
 | `updatedAt_gte` | string | No |  |

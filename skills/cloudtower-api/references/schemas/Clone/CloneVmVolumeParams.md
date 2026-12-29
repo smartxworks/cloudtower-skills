@@ -15,6 +15,7 @@
 
 | Field | Type | Required | Description |
 |-------|------|----------|-------------|
+| `provision_policy` | [VmVolumeProvisionPolicy](VmVolumeProvisionPolicy.md) | No |  |
 | `description` | string | No |  |
 | `name` | string | Yes |  |
 

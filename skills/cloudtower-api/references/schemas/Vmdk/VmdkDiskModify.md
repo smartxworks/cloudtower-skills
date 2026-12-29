@@ -13,6 +13,8 @@
 | `volume_name` | string | No |  |
 | `boot` | integer (int32) | No |  |
 | `vmdk_name` | string | Yes |  |
+| `provision_policy` | [VmVolumeProvisionPolicy](VmVolumeProvisionPolicy.md) | No |  |
+| `storage_config` | [StorageConfig](StorageConfig.md) | No |  |
 
 ## Nested Fields
 

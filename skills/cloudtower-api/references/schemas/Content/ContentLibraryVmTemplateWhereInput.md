@@ -44,6 +44,9 @@
 | `createdAt_lte` | string | No |  |
 | `createdAt_not` | string | No |  |
 | `createdAt_not_in` | string[] | No |  |
+| `datastores_every` | any | No |  |
+| `datastores_none` | any | No |  |
+| `datastores_some` | any | No |  |
 | `description` | string | No |  |
 | `description_contains` | string | No |  |
 | `description_ends_with` | string | No |  |
@@ -183,6 +186,9 @@
 | `video_type_not_in` | string[] | No |  |
 | `video_type_not_starts_with` | string | No |  |
 | `video_type_starts_with` | string | No |  |
+| `vm_template_configs_every` | any | No |  |
+| `vm_template_configs_none` | any | No |  |
+| `vm_template_configs_some` | any | No |  |
 | `vm_templates_every` | any | No |  |
 | `vm_templates_none` | any | No |  |
 | `vm_templates_some` | any | No |  |

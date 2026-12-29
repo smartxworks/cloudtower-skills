@@ -27,5 +27,6 @@
 | `replication_plans` | NestedReplicationPlan[] | No |  |
 | `retry_interval` | integer (int32) | No |  |
 | `storage_network` | [NestedReplicationServiceNetwork](NestedReplicationServiceNetwork.md) | Yes |  |
+| `sync_replication_plans` | NestedSyncReplicationPlan[] | No |  |
 | `updatedAt` | string | Yes |  |
 

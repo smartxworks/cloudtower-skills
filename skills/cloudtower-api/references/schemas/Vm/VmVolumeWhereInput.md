@@ -152,6 +152,20 @@
 | `path_not_in` | string[] | No |  |
 | `path_not_starts_with` | string | No |  |
 | `path_starts_with` | string | No |  |
+| `provision_policy` | string | No |  |
+| `provision_policy_contains` | string | No |  |
+| `provision_policy_ends_with` | string | No |  |
+| `provision_policy_gt` | string | No |  |
+| `provision_policy_gte` | string | No |  |
+| `provision_policy_in` | string[] | No |  |
+| `provision_policy_lt` | string | No |  |
+| `provision_policy_lte` | string | No |  |
+| `provision_policy_not` | string | No |  |
+| `provision_policy_not_contains` | string | No |  |
+| `provision_policy_not_ends_with` | string | No |  |
+| `provision_policy_not_in` | string[] | No |  |
+| `provision_policy_not_starts_with` | string | No |  |
+| `provision_policy_starts_with` | string | No |  |
 | `resident_in_cache` | boolean | No |  |
 | `resident_in_cache_not` | boolean | No |  |
 | `sharing` | boolean | No |  |
@@ -164,6 +178,7 @@
 | `size_lte` | integer (int64) | No |  |
 | `size_not` | integer (int64) | No |  |
 | `size_not_in` | integer[] | No |  |
+| `storage_cluster_config` | any | No |  |
 | `type` | any | No |  |
 | `type_in` | VmVolumeType[] | No |  |
 | `type_not` | any | No |  |

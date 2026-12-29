@@ -20,9 +20,9 @@
 | `description` | string | No |  |
 | `enable_window` | boolean | Yes |  |
 | `entityAsyncStatus` | any | No |  |
-| `full_interval` | integer (int32) | Yes |  |
-| `full_period` | [BackupPlanPeriod](BackupPlanPeriod.md) | Yes |  |
-| `full_time_point` | [NestedBackupPlanTimePoint](NestedBackupPlanTimePoint.md) | Yes |  |
+| `full_interval` | integer (int32) | No |  |
+| `full_period` | any | No |  |
+| `full_time_point` | any | No |  |
 | `id` | string | Yes |  |
 | `incremental_interval` | integer (int32) | No |  |
 | `incremental_period` | [BackupPlanPeriod](BackupPlanPeriod.md) | Yes |  |

@@ -12,6 +12,8 @@
 | `security_policies_some` | any | No |  |
 | `security_policies_none` | any | No |  |
 | `security_policies_every` | any | No |  |
+| `OR` | SecurityGroupWhereInput[] | No |  |
+| `NOT` | SecurityGroupWhereInput[] | No |  |
 | `name_starts_with` | string | No |  |
 | `name_not_starts_with` | string | No |  |
 | `name_not_in` | string[] | No |  |
@@ -90,7 +92,5 @@
 | `description_ends_with` | string | No |  |
 | `description_contains` | string | No |  |
 | `description` | string | No |  |
-| `OR` | SecurityGroupWhereInput[] | No |  |
-| `NOT` | SecurityGroupWhereInput[] | No |  |
 | `AND` | SecurityGroupWhereInput[] | No |  |
 

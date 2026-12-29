@@ -39,6 +39,14 @@
 | `allocatable_memory_bytes_lte` | integer (int64) | No |  |
 | `allocatable_memory_bytes_not` | integer (int64) | No |  |
 | `allocatable_memory_bytes_not_in` | integer[] | No |  |
+| `allocated_memory_bytes` | integer (int64) | No |  |
+| `allocated_memory_bytes_gt` | integer (int64) | No |  |
+| `allocated_memory_bytes_gte` | integer (int64) | No |  |
+| `allocated_memory_bytes_in` | integer[] | No |  |
+| `allocated_memory_bytes_lt` | integer (int64) | No |  |
+| `allocated_memory_bytes_lte` | integer (int64) | No |  |
+| `allocated_memory_bytes_not` | integer (int64) | No |  |
+| `allocated_memory_bytes_not_in` | integer[] | No |  |
 | `allocated_prioritized_space` | integer (int64) | No |  |
 | `allocated_prioritized_space_gt` | integer (int64) | No |  |
 | `allocated_prioritized_space_gte` | integer (int64) | No |  |
@@ -150,6 +158,9 @@
 | `data_ip_not_in` | string[] | No |  |
 | `data_ip_not_starts_with` | string | No |  |
 | `data_ip_starts_with` | string | No |  |
+| `datastore_mounts_every` | any | No |  |
+| `datastore_mounts_none` | any | No |  |
+| `datastore_mounts_some` | any | No |  |
 | `dirty_cache_space` | integer (int64) | No |  |
 | `dirty_cache_space_gt` | integer (int64) | No |  |
 | `dirty_cache_space_gte` | integer (int64) | No |  |
@@ -287,6 +298,16 @@
 | `management_ip_not_in` | string[] | No |  |
 | `management_ip_not_starts_with` | string | No |  |
 | `management_ip_starts_with` | string | No |  |
+| `memory_allocation_rate` | number (double) | No |  |
+| `memory_allocation_rate_gt` | number (double) | No |  |
+| `memory_allocation_rate_gte` | number (double) | No |  |
+| `memory_allocation_rate_in` | number[] | No |  |
+| `memory_allocation_rate_lt` | number (double) | No |  |
+| `memory_allocation_rate_lte` | number (double) | No |  |
+| `memory_allocation_rate_not` | number (double) | No |  |
+| `memory_allocation_rate_not_in` | number[] | No |  |
+| `memory_overcommit_enabled` | boolean | No |  |
+| `memory_overcommit_enabled_not` | boolean | No |  |
 | `merged_status` | any | No |  |
 | `merged_status_in` | HostMergedStatus[] | No |  |
 | `merged_status_not` | any | No |  |
@@ -368,6 +389,30 @@
 | `os_version_not_in` | string[] | No |  |
 | `os_version_not_starts_with` | string | No |  |
 | `os_version_starts_with` | string | No |  |
+| `overcommit_active_memory_bytes` | integer (int64) | No |  |
+| `overcommit_active_memory_bytes_gt` | integer (int64) | No |  |
+| `overcommit_active_memory_bytes_gte` | integer (int64) | No |  |
+| `overcommit_active_memory_bytes_in` | integer[] | No |  |
+| `overcommit_active_memory_bytes_lt` | integer (int64) | No |  |
+| `overcommit_active_memory_bytes_lte` | integer (int64) | No |  |
+| `overcommit_active_memory_bytes_not` | integer (int64) | No |  |
+| `overcommit_active_memory_bytes_not_in` | integer[] | No |  |
+| `overcommit_memory_bytes` | integer (int64) | No |  |
+| `overcommit_memory_bytes_gt` | integer (int64) | No |  |
+| `overcommit_memory_bytes_gte` | integer (int64) | No |  |
+| `overcommit_memory_bytes_in` | integer[] | No |  |
+| `overcommit_memory_bytes_lt` | integer (int64) | No |  |
+| `overcommit_memory_bytes_lte` | integer (int64) | No |  |
+| `overcommit_memory_bytes_not` | integer (int64) | No |  |
+| `overcommit_memory_bytes_not_in` | integer[] | No |  |
+| `overcommit_memory_ratio` | number (double) | No |  |
+| `overcommit_memory_ratio_gt` | number (double) | No |  |
+| `overcommit_memory_ratio_gte` | number (double) | No |  |
+| `overcommit_memory_ratio_in` | number[] | No |  |
+| `overcommit_memory_ratio_lt` | number (double) | No |  |
+| `overcommit_memory_ratio_lte` | number (double) | No |  |
+| `overcommit_memory_ratio_not` | number (double) | No |  |
+| `overcommit_memory_ratio_not_in` | number[] | No |  |
 | `perf_allocated_data_space` | integer (int64) | No |  |
 | `perf_allocated_data_space_gt` | integer (int64) | No |  |
 | `perf_allocated_data_space_gte` | integer (int64) | No |  |
@@ -467,6 +512,30 @@
 | `provisioned_memory_bytes_lte` | integer (int64) | No |  |
 | `provisioned_memory_bytes_not` | integer (int64) | No |  |
 | `provisioned_memory_bytes_not_in` | integer[] | No |  |
+| `reserved_memory_bytes` | integer (int64) | No |  |
+| `reserved_memory_bytes_gt` | integer (int64) | No |  |
+| `reserved_memory_bytes_gte` | integer (int64) | No |  |
+| `reserved_memory_bytes_in` | integer[] | No |  |
+| `reserved_memory_bytes_lt` | integer (int64) | No |  |
+| `reserved_memory_bytes_lte` | integer (int64) | No |  |
+| `reserved_memory_bytes_not` | integer (int64) | No |  |
+| `reserved_memory_bytes_not_in` | integer[] | No |  |
+| `running_pause_overcommit_memory_bytes` | integer (int64) | No |  |
+| `running_pause_overcommit_memory_bytes_gt` | integer (int64) | No |  |
+| `running_pause_overcommit_memory_bytes_gte` | integer (int64) | No |  |
+| `running_pause_overcommit_memory_bytes_in` | integer[] | No |  |
+| `running_pause_overcommit_memory_bytes_lt` | integer (int64) | No |  |
+| `running_pause_overcommit_memory_bytes_lte` | integer (int64) | No |  |
+| `running_pause_overcommit_memory_bytes_not` | integer (int64) | No |  |
+| `running_pause_overcommit_memory_bytes_not_in` | integer[] | No |  |
+| `running_pause_reserved_memory_bytes` | integer (int64) | No |  |
+| `running_pause_reserved_memory_bytes_gt` | integer (int64) | No |  |
+| `running_pause_reserved_memory_bytes_gte` | integer (int64) | No |  |
+| `running_pause_reserved_memory_bytes_in` | integer[] | No |  |
+| `running_pause_reserved_memory_bytes_lt` | integer (int64) | No |  |
+| `running_pause_reserved_memory_bytes_lte` | integer (int64) | No |  |
+| `running_pause_reserved_memory_bytes_not` | integer (int64) | No |  |
+| `running_pause_reserved_memory_bytes_not_in` | integer[] | No |  |
 | `running_pause_vm_memory_bytes` | integer (int64) | No |  |
 | `running_pause_vm_memory_bytes_gt` | integer (int64) | No |  |
 | `running_pause_vm_memory_bytes_gte` | integer (int64) | No |  |
@@ -607,6 +676,14 @@
 | `total_data_capacity_lte` | integer (int64) | No |  |
 | `total_data_capacity_not` | integer (int64) | No |  |
 | `total_data_capacity_not_in` | integer[] | No |  |
+| `total_logical_cpu_cores` | integer (int32) | No |  |
+| `total_logical_cpu_cores_gt` | integer (int32) | No |  |
+| `total_logical_cpu_cores_gte` | integer (int32) | No |  |
+| `total_logical_cpu_cores_in` | integer[] | No |  |
+| `total_logical_cpu_cores_lt` | integer (int32) | No |  |
+| `total_logical_cpu_cores_lte` | integer (int32) | No |  |
+| `total_logical_cpu_cores_not` | integer (int32) | No |  |
+| `total_logical_cpu_cores_not_in` | integer[] | No |  |
 | `total_memory_bytes` | integer (int64) | No |  |
 | `total_memory_bytes_gt` | integer (int64) | No |  |
 | `total_memory_bytes_gte` | integer (int64) | No |  |
@@ -615,6 +692,14 @@
 | `total_memory_bytes_lte` | integer (int64) | No |  |
 | `total_memory_bytes_not` | integer (int64) | No |  |
 | `total_memory_bytes_not_in` | integer[] | No |  |
+| `total_physical_memory_bytes` | integer (int64) | No |  |
+| `total_physical_memory_bytes_gt` | integer (int64) | No |  |
+| `total_physical_memory_bytes_gte` | integer (int64) | No |  |
+| `total_physical_memory_bytes_in` | integer[] | No |  |
+| `total_physical_memory_bytes_lt` | integer (int64) | No |  |
+| `total_physical_memory_bytes_lte` | integer (int64) | No |  |
+| `total_physical_memory_bytes_not` | integer (int64) | No |  |
+| `total_physical_memory_bytes_not_in` | integer[] | No |  |
 | `usb_devices_every` | any | No |  |
 | `usb_devices_none` | any | No |  |
 | `usb_devices_some` | any | No |  |

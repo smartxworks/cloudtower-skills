@@ -16,7 +16,11 @@
 | `cpu_sockets` | integer (int32) | No |  |
 | `description` | string | No |  |
 | `name` | string | Yes |  |
-| `upload_tasks` | string[] | Yes |  |
+| `upload_tasks` | string[] | Yes | Successful VMDK upload task IDs. For clustered-storage template imports,
+upload to the explicit or inferred storage_config.storage_cluster_id;
+otherwise upload to cluster_id. Use that target as cluster_id of /upload-elf-file. |
 | `parsed_ovf` | [ParsedOVF](ParsedOVF.md) | Yes |  |
+| `template_architecture` | [Architecture](Architecture.md) | No |  |
+| `storage_config` | [StorageConfig](StorageConfig.md) | No |  |
 | `cluster_id` | string | Yes |  |
 

@@ -8,6 +8,7 @@
 | Name | In | Type | Required | Description |
 |------|------|------|----------|-------------|
 | `content-language` | header | ContentLanguage | No |  |
+| `x-skip-resources` | header | string | No |  |
 | `external-cloudtower-id` | header | string | No |  |
 
 ## Request Body

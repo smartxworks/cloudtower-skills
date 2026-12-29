@@ -7,4 +7,5 @@
 | Field | Type | Required | Description |
 |-------|------|----------|-------------|
 | `id` | string | Yes |  |
+| `name` | string | Yes |  |
 

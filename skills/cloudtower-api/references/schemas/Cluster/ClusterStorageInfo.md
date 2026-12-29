@@ -11,6 +11,7 @@
 | `failure_data_space` | integer (int64) | No |  |
 | `used_data_space` | integer (int64) | No |  |
 | `total_data_capacity` | integer (int64) | No |  |
+| `storage_cluster_configs` | ClusterStorageClusterConfig[] | No |  |
 | `storage_cluster` | ClusterStorageInfo[] | No |  |
 | `stretch` | boolean | No |  |
 | `type` | [ClusterType](ClusterType.md) | Yes |  |

@@ -1,6 +1,6 @@
 # Nested Schemas
 
-306 schemas in this group.
+315 schemas in this group.
 
 | Schema | Type | Description |
 |--------|------|-------------|
@@ -48,6 +48,7 @@
 | [NestedConsistencyGroupSnapshot](NestedConsistencyGroupSnapshot.md) | object |  |
 | [NestedIscsiLun](NestedIscsiLun.md) | object |  |
 | [NestedNvmfNamespace](NestedNvmfNamespace.md) | object |  |
+| [NestedDatastore](NestedDatastore.md) | object |  |
 | [NestedElfImage](NestedElfImage.md) | object |  |
 | [NestedVmDisk](NestedVmDisk.md) | object |  |
 | [NestedVmSnapshot](NestedVmSnapshot.md) | object |  |
@@ -70,6 +71,10 @@
 | [NestedFrozenVlan](NestedFrozenVlan.md) | object |  |
 | [NestedTemplateVpcNic](NestedTemplateVpcNic.md) | object |  |
 | [NestedContentLibraryVmTemplateNic](NestedContentLibraryVmTemplateNic.md) | object |  |
+| [NestedVmVolumeTemplateRawFile](NestedVmVolumeTemplateRawFile.md) | object |  |
+| [NestedVmVolumeTemplateConfigFile](NestedVmVolumeTemplateConfigFile.md) | object |  |
+| [NestedVmTemplateConfigDisk](NestedVmTemplateConfigDisk.md) | object |  |
+| [NestedVmTemplateConfig](NestedVmTemplateConfig.md) | object |  |
 | [NestedStoragePolicyConfig](NestedStoragePolicyConfig.md) | object |  |
 | [NestedSnapshotInfo](NestedSnapshotInfo.md) | object |  |
 | [NestedZbsStorageInfo](NestedZbsStorageInfo.md) | object |  |
@@ -80,6 +85,7 @@
 | [NestedFilterRule](NestedFilterRule.md) | object |  |
 | [NestedView](NestedView.md) | object |  |
 | [NestedTask](NestedTask.md) | object |  |
+| [NestedDatastoreMount](NestedDatastoreMount.md) | object |  |
 | [NestedDiskPool](NestedDiskPool.md) | object |  |
 | [NestedMaintenanceHostState](NestedMaintenanceHostState.md) | object |  |
 | [NestedIpmi](NestedIpmi.md) | object |  |
@@ -158,6 +164,7 @@
 | [NestedFrozenDisks](NestedFrozenDisks.md) | object |  |
 | [NestedFrozenNic](NestedFrozenNic.md) | object |  |
 | [NestedTemplateNic](NestedTemplateNic.md) | object |  |
+| [NestedStorageClusterConfig](NestedStorageClusterConfig.md) | object |  |
 | [NestedSmtpServer](NestedSmtpServer.md) | object |  |
 | [NestedAggregateAlertNotifier](NestedAggregateAlertNotifier.md) | object |  |
 | [NestedGlobalAlertRule](NestedGlobalAlertRule.md) | object |  |
@@ -244,6 +251,7 @@
 | [NestedAggregatePmemDimm](NestedAggregatePmemDimm.md) | object |  |
 | [NestedAggregateRackTopo](NestedAggregateRackTopo.md) | object |  |
 | [NestedAggregateRegistryService](NestedAggregateRegistryService.md) | object |  |
+| [NestedSyncReplicationPlan](NestedSyncReplicationPlan.md) | object |  |
 | [NestedAggregateReplicaVm](NestedAggregateReplicaVm.md) | object |  |
 | [NestedAggregateReplicationPlan](NestedAggregateReplicationPlan.md) | object |  |
 | [NestedFailoverExecution](NestedFailoverExecution.md) | object |  |
@@ -261,6 +269,7 @@
 | [NestedAggregateSnmpTransport](NestedAggregateSnmpTransport.md) | object |  |
 | [NestedAggregateSnmpTrapReceiver](NestedAggregateSnmpTrapReceiver.md) | object |  |
 | [NestedAggregateSvtImage](NestedAggregateSvtImage.md) | object |  |
+| [NestedAggregateSyncReplicationPlan](NestedAggregateSyncReplicationPlan.md) | object |  |
 | [NestedAggregateSystemAuditLog](NestedAggregateSystemAuditLog.md) | object |  |
 | [NestedAggregateTask](NestedAggregateTask.md) | object |  |
 | [NestedAggregateUploadTask](NestedAggregateUploadTask.md) | object |  |

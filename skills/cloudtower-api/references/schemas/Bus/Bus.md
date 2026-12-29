@@ -5,6 +5,7 @@
 ## Values
 
 - `IDE`
+- `SATA`
 - `SCSI`
 - `USB`
 - `VIRTIO`

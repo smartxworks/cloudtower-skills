@@ -6,3 +6,5 @@
 
 - `Mail`
 - `Sms`
+- `Totp`
+- `TotpRecoveryCode`

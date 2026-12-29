@@ -8,6 +8,7 @@
 |-------|------|----------|-------------|
 | `clusters` | NestedCluster[] | No |  |
 | `createdAt` | string | Yes |  |
+| `datastores` | NestedDatastore[] | No |  |
 | `description` | string | Yes |  |
 | `elf_image_uuids` | string[] | Yes |  |
 | `elf_images` | NestedElfImage[] | No |  |

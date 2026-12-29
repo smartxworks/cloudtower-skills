@@ -7,12 +7,15 @@
 | Field | Type | Required | Description |
 |-------|------|----------|-------------|
 | `access_write_compress_enabled` | boolean | No |  |
+| `allocated_memory_bytes` | integer (int64) | No |  |
 | `allocated_prioritized_space` | integer (int64) | No |  |
 | `allocated_prioritized_space_usage` | number (double) | No |  |
 | `application_highest_version` | string | No |  |
 | `applications` | NestedApplication[] | No |  |
 | `architecture` | [Architecture](Architecture.md) | Yes |  |
 | `auto_converge` | boolean | No |  |
+| `cap_snapshot_unique_size` | integer (int64) | No |  |
+| `cap_volume_unique_size` | integer (int64) | No |  |
 | `commited_memory_bytes` | integer (int64) | No |  |
 | `connect_state` | [ConnectState](ConnectState.md) | Yes |  |
 | `consistency_groups` | NestedConsistencyGroup[] | No |  |
@@ -53,6 +56,7 @@
 | `max_chunk_num` | integer (int32) | No |  |
 | `max_physical_data_capacity` | integer (int64) | No |  |
 | `max_physical_data_capacity_per_node` | integer (int64) | No |  |
+| `memory_allocation_rate` | number (double) | No |  |
 | `metro_availability_checklist` | any | No |  |
 | `mgt_gateway` | string | No |  |
 | `mgt_netmask` | string | No |  |
@@ -66,6 +70,8 @@
 | `nvme_over_tcp_enabled` | boolean | No |  |
 | `nvmf_enabled` | boolean | No |  |
 | `overall_efficiency` | number (double) | No |  |
+| `overcommit_memory_ratio` | number (double) | No |  |
+| `overprovision_ratio` | number (double) | No |  |
 | `perf_allocated_data_space` | integer (int64) | No |  |
 | `perf_failure_data_space` | integer (int64) | No |  |
 | `perf_total_data_capacity` | integer (int64) | No |  |

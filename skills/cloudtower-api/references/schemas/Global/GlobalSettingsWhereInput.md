@@ -9,6 +9,10 @@
 | `AND` | GlobalSettingsWhereInput[] | No |  |
 | `NOT` | GlobalSettingsWhereInput[] | No |  |
 | `OR` | GlobalSettingsWhereInput[] | No |  |
+| `entityAsyncStatus` | any | No |  |
+| `entityAsyncStatus_in` | EntityAsyncStatus[] | No |  |
+| `entityAsyncStatus_not` | any | No |  |
+| `entityAsyncStatus_not_in` | EntityAsyncStatus[] | No |  |
 | `id` | string | No |  |
 | `id_contains` | string | No |  |
 | `id_ends_with` | string | No |  |

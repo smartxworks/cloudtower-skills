@@ -2,7 +2,7 @@
 name: cloudtower-api
 description: cloudtower operation API and SDK. Use when working with the cloudtower-api or when the user needs to interact with this API.
 metadata:
-  api-version: "4.8.0"
+  api-version: "2.24.0"
   openapi-version: "3.0.0"
 ---
 
@@ -17,9 +17,9 @@ This API documentation is split into multiple files for on-demand loading.
 **Directory structure:**
 ```
 references/
-├── resources/      # 130 resource index files
-├── operations/     # 575 operation detail files
-└── schemas/        # 164 schema groups, 1894 schema files
+├── resources/      # 131 resource index files
+├── operations/     # 583 operation detail files
+└── schemas/        # 169 schema groups, 1955 schema files
 ```
 
 **Navigation flow:**
@@ -66,18 +66,18 @@ Exception: task query in [**Async Operations and Tasks**](#async-operations-and-
 
 ## Resources
 
-- **Vm** → `references/resources/Vm.md` (58 ops)
+- **Vm** → `references/resources/Vm.md` (61 ops)
 - **Metrics** → `references/resources/Metrics.md` (17 ops)
-- **Cluster** → `references/resources/Cluster.md` (15 ops)
+- **Cluster** → `references/resources/Cluster.md` (16 ops)
 - **BackupPlan** → `references/resources/BackupPlan.md` (13 ops)
 - **Host** → `references/resources/Host.md` (11 ops)
 - **ContentLibraryVmTemplate** → `references/resources/ContentLibraryVmTemplate.md` (10 ops)
 - **VmVolume** → `references/resources/VmVolume.md` (10 ops)
+- **ContentLibraryImage** → `references/resources/ContentLibraryImage.md` (9 ops)
 - **GlobalSettings** → `references/resources/GlobalSettings.md` (9 ops)
-- **ContentLibraryImage** → `references/resources/ContentLibraryImage.md` (8 ops)
+- **User** → `references/resources/User.md` (9 ops)
 - **IscsiLun** → `references/resources/IscsiLun.md` (8 ops)
 - **SnapshotPlan** → `references/resources/SnapshotPlan.md` (8 ops)
-- **User** → `references/resources/User.md` (8 ops)
 - **CloudTowerApplication** → `references/resources/CloudTowerApplication.md` (7 ops)
 - **Datacenter** → `references/resources/Datacenter.md` (7 ops)
 - **Label** → `references/resources/Label.md` (7 ops)
@@ -172,6 +172,7 @@ Exception: task query in [**Async Operations and Tasks**](#async-operations-and-
 - **ReportTask** → `references/resources/ReportTask.md` (2 ops)
 - **SmtpServer** → `references/resources/SmtpServer.md` (2 ops)
 - **SnapshotPlanTask** → `references/resources/SnapshotPlanTask.md` (2 ops)
+- **SyncReplicationPlan** → `references/resources/SyncReplicationPlan.md` (2 ops)
 - **SystemAuditLog** → `references/resources/SystemAuditLog.md` (2 ops)
 - **V2EverouteLicense** → `references/resources/V2EverouteLicense.md` (2 ops)
 - **VirtualPrivateCloudClusterBinding** → `references/resources/VirtualPrivateCloudClusterBinding.md` (2 ops)

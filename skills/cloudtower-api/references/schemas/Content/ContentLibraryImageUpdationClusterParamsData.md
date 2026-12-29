@@ -6,5 +6,6 @@
 
 | Field | Type | Required | Description |
 |-------|------|----------|-------------|
-| `clusters` | [ClusterWhereInput](ClusterWhereInput.md) | Yes |  |
+| `datastores` | any | No |  |
+| `clusters` | [ClusterWhereInput](ClusterWhereInput.md) | No |  |
 

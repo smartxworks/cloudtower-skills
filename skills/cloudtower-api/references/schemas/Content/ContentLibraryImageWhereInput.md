@@ -20,6 +20,9 @@
 | `createdAt_lte` | string | No |  |
 | `createdAt_not` | string | No |  |
 | `createdAt_not_in` | string[] | No |  |
+| `datastores_every` | any | No |  |
+| `datastores_none` | any | No |  |
+| `datastores_some` | any | No |  |
 | `description` | string | No |  |
 | `description_contains` | string | No |  |
 | `description_ends_with` | string | No |  |

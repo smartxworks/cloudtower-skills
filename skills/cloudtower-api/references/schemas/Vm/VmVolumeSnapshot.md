@@ -21,9 +21,11 @@
 | `local_created_at` | string | Yes |  |
 | `local_id` | string | Yes |  |
 | `name` | string | Yes |  |
+| `provision_policy` | string | No |  |
 | `resident_in_cache` | boolean | No |  |
 | `shared_size` | number (double) | No |  |
 | `size` | number (double) | No |  |
+| `storage_cluster_config` | any | No |  |
 | `type` | [VmVolumeSnapshotType](VmVolumeSnapshotType.md) | Yes |  |
 | `unique_size` | number (double) | No |  |
 | `vm_volume` | any | No |  |

@@ -1,6 +1,6 @@
 # Get Schemas
 
-263 schemas in this group.
+267 schemas in this group.
 
 | Schema | Type | Description |
 |--------|------|-------------|
@@ -9,11 +9,13 @@
 | [GetMetaLeaderRequestBody](GetMetaLeaderRequestBody.md) | object |  |
 | [GetClusterStorageInfoEffect](GetClusterStorageInfoEffect.md) | object |  |
 | [GetClusterStorageInfoRequestBody](GetClusterStorageInfoRequestBody.md) | object |  |
+| [GetClusterNtpServicesRequestBody](GetClusterNtpServicesRequestBody.md) | object |  |
 | [GetClusterPinInPerformanceInfoRequestBody](GetClusterPinInPerformanceInfoRequestBody.md) | object |  |
 | [GetExportFileDownloadLinksParams](GetExportFileDownloadLinksParams.md) | object |  |
 | [GetVmsRequestBody](GetVmsRequestBody.md) | object |  |
 | [GetVmVncInfoParams](GetVmVncInfoParams.md) | object |  |
 | [GetGpuDevicesRequestBody](GetGpuDevicesRequestBody.md) | object |  |
+| [GetLabelsRequestBody](GetLabelsRequestBody.md) | object |  |
 | [GetVmMetricInput](GetVmMetricInput.md) | object |  |
 | [GetVmNetWorkMetricInput](GetVmNetWorkMetricInput.md) | object |  |
 | [GetDiskMetricInput](GetDiskMetricInput.md) | object |  |
@@ -65,6 +67,7 @@
 | [GetNvmfNamespaceSnapshotsRequestBody](GetNvmfNamespaceSnapshotsRequestBody.md) | object |  |
 | [GetContentLibraryVmTemplatesRequestBody](GetContentLibraryVmTemplatesRequestBody.md) | object |  |
 | [GetNvmfSubsystemsRequestBody](GetNvmfSubsystemsRequestBody.md) | object |  |
+| [GetAuthConfigsParams](GetAuthConfigsParams.md) | object |  |
 | [GetAlertNotifiersRequestBody](GetAlertNotifiersRequestBody.md) | object |  |
 | [GetAlertNotifiersConnectionRequestBody](GetAlertNotifiersConnectionRequestBody.md) | object |  |
 | [GetAlertRulesRequestBody](GetAlertRulesRequestBody.md) | object |  |
@@ -143,7 +146,6 @@
 | [GetIscsiTargetsConnectionRequestBody](GetIscsiTargetsConnectionRequestBody.md) | object |  |
 | [GetIsolationPoliciesRequestBody](GetIsolationPoliciesRequestBody.md) | object |  |
 | [GetIsolationPoliciesConnectionRequestBody](GetIsolationPoliciesConnectionRequestBody.md) | object |  |
-| [GetLabelsRequestBody](GetLabelsRequestBody.md) | object |  |
 | [GetLabelsConnectionRequestBody](GetLabelsConnectionRequestBody.md) | object |  |
 | [GetLicensesRequestBody](GetLicensesRequestBody.md) | object |  |
 | [GetLicensesConnectionRequestBody](GetLicensesConnectionRequestBody.md) | object |  |
@@ -197,6 +199,8 @@
 | [GetSnmpTrapReceiversConnectionRequestBody](GetSnmpTrapReceiversConnectionRequestBody.md) | object |  |
 | [GetSvtImagesRequestBody](GetSvtImagesRequestBody.md) | object |  |
 | [GetSvtImagesConnectionRequestBody](GetSvtImagesConnectionRequestBody.md) | object |  |
+| [GetSyncReplicationPlansRequestBody](GetSyncReplicationPlansRequestBody.md) | object |  |
+| [GetSyncReplicationPlansConnectionRequestBody](GetSyncReplicationPlansConnectionRequestBody.md) | object |  |
 | [GetSystemAuditLogsConnectionRequestBody](GetSystemAuditLogsConnectionRequestBody.md) | object |  |
 | [GetTasksConnectionRequestBody](GetTasksConnectionRequestBody.md) | object |  |
 | [GetUploadTasksRequestBody](GetUploadTasksRequestBody.md) | object |  |

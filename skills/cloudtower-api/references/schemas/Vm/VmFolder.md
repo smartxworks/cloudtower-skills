@@ -10,6 +10,9 @@
 | `id` | string | Yes |  |
 | `local_id` | string | No |  |
 | `name` | string | Yes |  |
+| `parent` | any | No |  |
+| `path` | string | No |  |
+| `total_vm_num` | integer (int32) | No |  |
 | `vm_num` | integer (int32) | No |  |
 | `vms` | NestedVm[] | No |  |
 

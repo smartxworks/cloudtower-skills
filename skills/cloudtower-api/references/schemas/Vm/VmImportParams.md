@@ -26,6 +26,7 @@
 | `description` | string | No |  |
 | `name` | string | Yes |  |
 | `host_id` | string | No |  |
+| `storage_config` | [StorageConfig](StorageConfig.md) | No |  |
 | `cluster_id` | string | Yes |  |
 | `upload_tasks` | string[] | Yes |  |
 | `owner_id` | string | No |  |
