@@ -11,6 +11,14 @@
 | `OR` | ClusterWhereInput[] | No |  |
 | `access_write_compress_enabled` | boolean | No |  |
 | `access_write_compress_enabled_not` | boolean | No |  |
+| `allocated_memory_bytes` | integer (int64) | No |  |
+| `allocated_memory_bytes_gt` | integer (int64) | No |  |
+| `allocated_memory_bytes_gte` | integer (int64) | No |  |
+| `allocated_memory_bytes_in` | integer[] | No |  |
+| `allocated_memory_bytes_lt` | integer (int64) | No |  |
+| `allocated_memory_bytes_lte` | integer (int64) | No |  |
+| `allocated_memory_bytes_not` | integer (int64) | No |  |
+| `allocated_memory_bytes_not_in` | integer[] | No |  |
 | `allocated_prioritized_space` | integer (int64) | No |  |
 | `allocated_prioritized_space_gt` | integer (int64) | No |  |
 | `allocated_prioritized_space_gte` | integer (int64) | No |  |
@@ -50,6 +58,22 @@
 | `architecture_not_in` | Architecture[] | No |  |
 | `auto_converge` | boolean | No |  |
 | `auto_converge_not` | boolean | No |  |
+| `cap_snapshot_unique_size` | integer (int64) | No |  |
+| `cap_snapshot_unique_size_gt` | integer (int64) | No |  |
+| `cap_snapshot_unique_size_gte` | integer (int64) | No |  |
+| `cap_snapshot_unique_size_in` | integer[] | No |  |
+| `cap_snapshot_unique_size_lt` | integer (int64) | No |  |
+| `cap_snapshot_unique_size_lte` | integer (int64) | No |  |
+| `cap_snapshot_unique_size_not` | integer (int64) | No |  |
+| `cap_snapshot_unique_size_not_in` | integer[] | No |  |
+| `cap_volume_unique_size` | integer (int64) | No |  |
+| `cap_volume_unique_size_gt` | integer (int64) | No |  |
+| `cap_volume_unique_size_gte` | integer (int64) | No |  |
+| `cap_volume_unique_size_in` | integer[] | No |  |
+| `cap_volume_unique_size_lt` | integer (int64) | No |  |
+| `cap_volume_unique_size_lte` | integer (int64) | No |  |
+| `cap_volume_unique_size_not` | integer (int64) | No |  |
+| `cap_volume_unique_size_not_in` | integer[] | No |  |
 | `commited_memory_bytes` | integer (int64) | No |  |
 | `commited_memory_bytes_gt` | integer (int64) | No |  |
 | `commited_memory_bytes_gte` | integer (int64) | No |  |
@@ -332,6 +356,14 @@
 | `max_physical_data_capacity_per_node_lte` | integer (int64) | No |  |
 | `max_physical_data_capacity_per_node_not` | integer (int64) | No |  |
 | `max_physical_data_capacity_per_node_not_in` | integer[] | No |  |
+| `memory_allocation_rate` | number (double) | No |  |
+| `memory_allocation_rate_gt` | number (double) | No |  |
+| `memory_allocation_rate_gte` | number (double) | No |  |
+| `memory_allocation_rate_in` | number[] | No |  |
+| `memory_allocation_rate_lt` | number (double) | No |  |
+| `memory_allocation_rate_lte` | number (double) | No |  |
+| `memory_allocation_rate_not` | number (double) | No |  |
+| `memory_allocation_rate_not_in` | number[] | No |  |
 | `mgt_gateway` | string | No |  |
 | `mgt_gateway_contains` | string | No |  |
 | `mgt_gateway_ends_with` | string | No |  |
@@ -410,6 +442,22 @@
 | `overall_efficiency_lte` | number (double) | No |  |
 | `overall_efficiency_not` | number (double) | No |  |
 | `overall_efficiency_not_in` | number[] | No |  |
+| `overcommit_memory_ratio` | number (double) | No |  |
+| `overcommit_memory_ratio_gt` | number (double) | No |  |
+| `overcommit_memory_ratio_gte` | number (double) | No |  |
+| `overcommit_memory_ratio_in` | number[] | No |  |
+| `overcommit_memory_ratio_lt` | number (double) | No |  |
+| `overcommit_memory_ratio_lte` | number (double) | No |  |
+| `overcommit_memory_ratio_not` | number (double) | No |  |
+| `overcommit_memory_ratio_not_in` | number[] | No |  |
+| `overprovision_ratio` | number (double) | No |  |
+| `overprovision_ratio_gt` | number (double) | No |  |
+| `overprovision_ratio_gte` | number (double) | No |  |
+| `overprovision_ratio_in` | number[] | No |  |
+| `overprovision_ratio_lt` | number (double) | No |  |
+| `overprovision_ratio_lte` | number (double) | No |  |
+| `overprovision_ratio_not` | number (double) | No |  |
+| `overprovision_ratio_not_in` | number[] | No |  |
 | `perf_allocated_data_space` | integer (int64) | No |  |
 | `perf_allocated_data_space_gt` | integer (int64) | No |  |
 | `perf_allocated_data_space_gte` | integer (int64) | No |  |

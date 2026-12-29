@@ -1,6 +1,6 @@
 # Cluster Schemas
 
-41 schemas in this group.
+44 schemas in this group.
 
 | Schema | Type | Description |
 |--------|------|-------------|
@@ -20,16 +20,20 @@
 | [ClusterEnableIscsiUpdationParams](ClusterEnableIscsiUpdationParams.md) | object |  |
 | [ClusterDeletionParams](ClusterDeletionParams.md) | object |  |
 | [ClusterStorageInfo](ClusterStorageInfo.md) | object |  |
+| [ClusterStorageClusterConfigDatastore](ClusterStorageClusterConfigDatastore.md) | object |  |
+| [ClusterStorageClusterConfig](ClusterStorageClusterConfig.md) | object |  |
 | [ClusterStorageInfoEcConfig](ClusterStorageInfoEcConfig.md) | object |  |
 | [ClusterPinInPerformanceInfo](ClusterPinInPerformanceInfo.md) | object |  |
 | [ClusterEnablePinInPerformanceDiskPoolType](ClusterEnablePinInPerformanceDiskPoolType.md) | object |  |
 | [ClusterEnablePinInPerformanceHostType](ClusterEnablePinInPerformanceHostType.md) | object |  |
 | [ClusterEnablePinInPerformanceParams](ClusterEnablePinInPerformanceParams.md) | object |  |
 | [ClusterDisablePinInPerformanceParams](ClusterDisablePinInPerformanceParams.md) | object |  |
+| [ClusterNtpServicesInfo](ClusterNtpServicesInfo.md) | object |  |
 | [ClusterRecycleBinCreationParams](ClusterRecycleBinCreationParams.md) | object |  |
 | [ClusterRecycleBinUpdationParams](ClusterRecycleBinUpdationParams.md) | object |  |
 | [ClusterRecycleBinDeletionParams](ClusterRecycleBinDeletionParams.md) | object |  |
 | [ClusterOrderByInput](ClusterOrderByInput.md) | enum |  |
+| [ClusterWhereUniqueInput](ClusterWhereUniqueInput.md) | object |  |
 | [ClusterImage](ClusterImage.md) | object |  |
 | [ClusterImageOrderByInput](ClusterImageOrderByInput.md) | enum |  |
 | [ClusterImageWhereInput](ClusterImageWhereInput.md) | object |  |
@@ -44,4 +48,3 @@
 | [ClusterUpgradeHistoryWhereInput](ClusterUpgradeHistoryWhereInput.md) | object |  |
 | [ClusterUpgradeHistoryConnection](ClusterUpgradeHistoryConnection.md) | object |  |
 | [ClusterConnection](ClusterConnection.md) | object |  |
-| [ClusterWhereUniqueInput](ClusterWhereUniqueInput.md) | object |  |

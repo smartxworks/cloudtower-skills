@@ -52,6 +52,29 @@
 | `name_not_in` | string[] | No |  |
 | `name_not_starts_with` | string | No |  |
 | `name_starts_with` | string | No |  |
+| `parent` | any | No |  |
+| `path` | string | No |  |
+| `path_contains` | string | No |  |
+| `path_ends_with` | string | No |  |
+| `path_gt` | string | No |  |
+| `path_gte` | string | No |  |
+| `path_in` | string[] | No |  |
+| `path_lt` | string | No |  |
+| `path_lte` | string | No |  |
+| `path_not` | string | No |  |
+| `path_not_contains` | string | No |  |
+| `path_not_ends_with` | string | No |  |
+| `path_not_in` | string[] | No |  |
+| `path_not_starts_with` | string | No |  |
+| `path_starts_with` | string | No |  |
+| `total_vm_num` | integer (int32) | No |  |
+| `total_vm_num_gt` | integer (int32) | No |  |
+| `total_vm_num_gte` | integer (int32) | No |  |
+| `total_vm_num_in` | integer[] | No |  |
+| `total_vm_num_lt` | integer (int32) | No |  |
+| `total_vm_num_lte` | integer (int32) | No |  |
+| `total_vm_num_not` | integer (int32) | No |  |
+| `total_vm_num_not_in` | integer[] | No |  |
 | `vm_num` | integer (int32) | No |  |
 | `vm_num_gt` | integer (int32) | No |  |
 | `vm_num_gte` | integer (int32) | No |  |

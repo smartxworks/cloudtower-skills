@@ -16,6 +16,7 @@
 | POST | `/get-cluster-storage-info` |  | [View](../operations/GetClusterStorageInfo.md) |
 | POST | `/enable-cluster-pin-in-performance` |  | [View](../operations/UpdateClusterEnablePinInPerformance.md) |
 | POST | `/disable-cluster-pin-in-performance` |  | [View](../operations/UpdateClusterDisablePinInPerformance.md) |
+| POST | `/get-cluster-ntp-services` |  | [View](../operations/GetClusterNtpServices.md) |
 | POST | `/get-cluster-pin-in-performance-info` |  | [View](../operations/GetClusterPinInPerformanceInfo.md) |
 | POST | `/get-clusters` |  | [View](../operations/GetClusters.md) |
 | POST | `/get-clusters-connection` |  | [View](../operations/GetClustersConnection.md) |

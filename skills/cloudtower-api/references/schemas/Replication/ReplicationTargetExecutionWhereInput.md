@@ -9,6 +9,14 @@
 | `AND` | ReplicationTargetExecutionWhereInput[] | No |  |
 | `NOT` | ReplicationTargetExecutionWhereInput[] | No |  |
 | `OR` | ReplicationTargetExecutionWhereInput[] | No |  |
+| `createdAt` | string | No |  |
+| `createdAt_gt` | string | No |  |
+| `createdAt_gte` | string | No |  |
+| `createdAt_in` | string[] | No |  |
+| `createdAt_lt` | string | No |  |
+| `createdAt_lte` | string | No |  |
+| `createdAt_not` | string | No |  |
+| `createdAt_not_in` | string[] | No |  |
 | `creation` | any | No |  |
 | `creation_in` | ReplicationTargetExecutionCreation[] | No |  |
 | `creation_not` | any | No |  |
@@ -81,4 +89,12 @@
 | `type_in` | BackupExecutionType[] | No |  |
 | `type_not` | any | No |  |
 | `type_not_in` | BackupExecutionType[] | No |  |
+| `updatedAt` | string | No |  |
+| `updatedAt_gt` | string | No |  |
+| `updatedAt_gte` | string | No |  |
+| `updatedAt_in` | string[] | No |  |
+| `updatedAt_lt` | string | No |  |
+| `updatedAt_lte` | string | No |  |
+| `updatedAt_not` | string | No |  |
+| `updatedAt_not_in` | string[] | No |  |
 

@@ -5,7 +5,9 @@
 ## Values
 
 - `ACCESS`
+- `CUSTOM`
 - `ERSPAN`
+- `INTERNAL`
 - `MANAGEMENT`
 - `MIGRATION`
 - `STORAGE`

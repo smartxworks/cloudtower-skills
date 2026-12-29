@@ -6,6 +6,7 @@
 
 | Field | Type | Required | Description |
 |-------|------|----------|-------------|
+| `storage_config` | [StorageConfig](StorageConfig.md) | No |  |
 | `owner` | [VmOwnerParams](VmOwnerParams.md) | No |  |
 | `gpu_devices` | VmGpuOperationParams[] | No |  |
 | `cloud_init` | [TemplateCloudInit](TemplateCloudInit.md) | No |  |

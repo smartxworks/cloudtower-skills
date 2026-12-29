@@ -2,6 +2,7 @@
 
 **Resource:** [ContentLibraryImage](../resources/ContentLibraryImage.md)
 **Operation ID:** `ImportContentLibraryImage`
+⚠️ **Deprecated**
 
 ## Parameters
 

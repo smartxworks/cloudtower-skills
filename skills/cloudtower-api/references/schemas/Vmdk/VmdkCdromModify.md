@@ -11,4 +11,5 @@
 | `elf_image_id` | string | No |  |
 | `boot` | integer (int32) | No |  |
 | `index` | integer (int32) | Yes |  |
+| `storage_config` | [StorageConfig](StorageConfig.md) | No |  |
 

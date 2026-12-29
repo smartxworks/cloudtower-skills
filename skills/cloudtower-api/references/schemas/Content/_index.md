@@ -1,6 +1,6 @@
 # Content Schemas
 
-29 schemas in this group.
+32 schemas in this group.
 
 | Schema | Type | Description |
 |--------|------|-------------|
@@ -17,6 +17,9 @@
 | [ContentLibraryImageImportData](ContentLibraryImageImportData.md) | object |  |
 | [ContentLibraryImageImportParams](ContentLibraryImageImportParams.md) | object |  |
 | [ContentLibraryVmTemplate](ContentLibraryVmTemplate.md) | object |  |
+| [ContentLibraryVmTemplateStorageConfig](ContentLibraryVmTemplateStorageConfig.md) | object | Storage target for a template file. Currently only |
+| [ContentLibraryVmTemplateVolumeStoragePlacement](ContentLibraryVmTemplateVolumeStoragePlacement.md) | object |  |
+| [ContentLibraryVmTemplateStoragePlacement](ContentLibraryVmTemplateStoragePlacement.md) | object |  |
 | [ContentLibraryVmTemplateCreationParams](ContentLibraryVmTemplateCreationParams.md) | object |  |
 | [ContentLibraryVmTemplateUpdationParamsData](ContentLibraryVmTemplateUpdationParamsData.md) | object |  |
 | [ContentLibraryVmTemplateUpdationParams](ContentLibraryVmTemplateUpdationParams.md) | object |  |

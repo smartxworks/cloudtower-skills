@@ -36,6 +36,8 @@
 - `name_DESC`
 - `path_ASC`
 - `path_DESC`
+- `provision_policy_ASC`
+- `provision_policy_DESC`
 - `resident_in_cache_ASC`
 - `resident_in_cache_DESC`
 - `sharing_ASC`

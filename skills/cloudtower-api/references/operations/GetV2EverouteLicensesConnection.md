@@ -1,4 +1,4 @@
-# POST /get-v-2-everoute-licenses-connection
+# POST /get-v2-everoute-licenses-connection
 
 **Resource:** [V2EverouteLicense](../resources/V2EverouteLicense.md)
 **Operation ID:** `GetV2EverouteLicensesConnection`

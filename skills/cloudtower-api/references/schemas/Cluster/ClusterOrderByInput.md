@@ -6,6 +6,8 @@
 
 - `access_write_compress_enabled_ASC`
 - `access_write_compress_enabled_DESC`
+- `allocated_memory_bytes_ASC`
+- `allocated_memory_bytes_DESC`
 - `allocated_prioritized_space_ASC`
 - `allocated_prioritized_space_DESC`
 - `allocated_prioritized_space_usage_ASC`
@@ -16,6 +18,10 @@
 - `architecture_DESC`
 - `auto_converge_ASC`
 - `auto_converge_DESC`
+- `cap_snapshot_unique_size_ASC`
+- `cap_snapshot_unique_size_DESC`
+- `cap_volume_unique_size_ASC`
+- `cap_volume_unique_size_DESC`
 - `commited_memory_bytes_ASC`
 - `commited_memory_bytes_DESC`
 - `connect_state_ASC`
@@ -82,6 +88,8 @@
 - `max_physical_data_capacity_DESC`
 - `max_physical_data_capacity_per_node_ASC`
 - `max_physical_data_capacity_per_node_DESC`
+- `memory_allocation_rate_ASC`
+- `memory_allocation_rate_DESC`
 - `metro_availability_checklist_ASC`
 - `metro_availability_checklist_DESC`
 - `mgt_gateway_ASC`
@@ -106,6 +114,10 @@
 - `nvmf_enabled_DESC`
 - `overall_efficiency_ASC`
 - `overall_efficiency_DESC`
+- `overcommit_memory_ratio_ASC`
+- `overcommit_memory_ratio_DESC`
+- `overprovision_ratio_ASC`
+- `overprovision_ratio_DESC`
 - `perf_allocated_data_space_ASC`
 - `perf_allocated_data_space_DESC`
 - `perf_failure_data_space_ASC`

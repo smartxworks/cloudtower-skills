@@ -1,6 +1,6 @@
 # Vm Schemas
 
-149 schemas in this group.
+158 schemas in this group.
 
 | Schema | Type | Description |
 |--------|------|-------------|
@@ -19,12 +19,18 @@
 | [VmVolumeWhereInput](VmVolumeWhereInput.md) | object |  |
 | [VmVolumeType](VmVolumeType.md) | enum |  |
 | [VmTemplateWhereInput](VmTemplateWhereInput.md) | object |  |
-| [VmNicWhereInput](VmNicWhereInput.md) | object |  |
+| [VmTemplateConfigWhereInput](VmTemplateConfigWhereInput.md) | object |  |
+| [VmTemplateConfigDiskWhereInput](VmTemplateConfigDiskWhereInput.md) | object |  |
+| [VmVolumeTemplateConfigFileWhereInput](VmVolumeTemplateConfigFileWhereInput.md) | object |  |
+| [VmVolumeTemplateRawFileWhereInput](VmVolumeTemplateRawFileWhereInput.md) | object |  |
+| [VmTemplateConfigDiskVolumeStorageType](VmTemplateConfigDiskVolumeStorageType.md) | enum |  |
+| [VmGuestsOperationSystem](VmGuestsOperationSystem.md) | enum |  |
+| [VmTemplateConfigNicWhereInput](VmTemplateConfigNicWhereInput.md) | object |  |
 | [VmNicModel](VmNicModel.md) | enum |  |
 | [VmNicType](VmNicType.md) | enum |  |
+| [VmNicWhereInput](VmNicWhereInput.md) | object |  |
 | [VmVolumeSnapshotWhereInput](VmVolumeSnapshotWhereInput.md) | object |  |
 | [VmVolumeSnapshotType](VmVolumeSnapshotType.md) | enum |  |
-| [VmGuestsOperationSystem](VmGuestsOperationSystem.md) | enum |  |
 | [VmStatus](VmStatus.md) | enum |  |
 | [VmVideoType](VmVideoType.md) | enum |  |
 | [VmPlacementGroupWhereInput](VmPlacementGroupWhereInput.md) | object |  |
@@ -37,6 +43,7 @@
 | [VmMetaData](VmMetaData.md) | object |  |
 | [VmExportFileWhereUniqueInput](VmExportFileWhereUniqueInput.md) | object |  |
 | [Vm](Vm.md) | object |  |
+| [VmVolumeProvisionPolicy](VmVolumeProvisionPolicy.md) | enum |  |
 | [VmCdRomParams](VmCdRomParams.md) | object |  |
 | [VmDiskParams](VmDiskParams.md) | object |  |
 | [VmNicQosTraffic](VmNicQosTraffic.md) | object |  |
@@ -80,6 +87,8 @@
 | [VmMigrateAcrossClusterParams](VmMigrateAcrossClusterParams.md) | object |  |
 | [VmAddFolderParams](VmAddFolderParams.md) | object |  |
 | [VmUpdateAdvancedOptionsParams](VmUpdateAdvancedOptionsParams.md) | object |  |
+| [VmUpdateSyncTimeOnResumeParamsData](VmUpdateSyncTimeOnResumeParamsData.md) | object |  |
+| [VmUpdateSyncTimeOnResumeParams](VmUpdateSyncTimeOnResumeParams.md) | object |  |
 | [VmUpdateHostOptionsParams](VmUpdateHostOptionsParams.md) | object |  |
 | [VmResetGuestOsPasswordParams](VmResetGuestOsPasswordParams.md) | object |  |
 | [VmUpdateOwnerParams](VmUpdateOwnerParams.md) | object |  |

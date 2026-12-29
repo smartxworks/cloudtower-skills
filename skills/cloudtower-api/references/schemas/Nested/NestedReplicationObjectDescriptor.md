@@ -13,5 +13,6 @@
 | `parent_object_local_id` | string | No |  |
 | `parent_object_name` | string | No |  |
 | `tower_deploy_id` | string | No |  |
+| `type` | [ReplicationObjectType](ReplicationObjectType.md) | Yes |  |
 | `zbs_volume_id` | string | No |  |
 

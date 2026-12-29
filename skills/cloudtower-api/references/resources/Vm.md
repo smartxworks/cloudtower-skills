@@ -51,6 +51,7 @@
 | POST | `/add-vm-to-folder` |  | [View](../operations/AddVmToFolder.md) |
 | POST | `/remove-vm-from-folder` |  | [View](../operations/RemoveVmToFolder.md) |
 | POST | `/update-vm-advanced-options` |  | [View](../operations/UpdateVmAdvancedOptions.md) |
+| POST | `/update-vm-sync-time-on-resume` |  | [View](../operations/UpdateVmSyncTimeOnResume.md) |
 | POST | `/update-vm-host-options` |  | [View](../operations/UpdateVmHostOptions.md) |
 | POST | `/reset-vm-guest-os-password` |  | [View](../operations/ResetVmGuestOsPassword.md) |
 | POST | `/update-vm-owner` |  | [View](../operations/UpdateVmOwner.md) |
@@ -60,5 +61,7 @@
 | POST | `/get-vm-gpu-device-info` |  | [View](../operations/GetVmGpuDeviceInfo.md) |
 | POST | `/get-vm-vnc-info` |  | [View](../operations/GetVmVncInfo.md) |
 | POST | `/update-vm-vpc-nic` |  | [View](../operations/UpdateVmNicVpcInfo.md) |
+| POST | `/download_nvram` |  | [View](../operations/DownloadNvram.md) |
+| POST | `/upload_nvram` |  | [View](../operations/UploadNvram.md) |
 | POST | `/get-vms` |  | [View](../operations/GetVms.md) |
 | POST | `/get-vms-connection` |  | [View](../operations/GetVmsConnection.md) |

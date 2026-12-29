@@ -13,6 +13,7 @@
 | `cpu` | any | No |  |
 | `cpu_model` | string | No |  |
 | `createdAt` | string | Yes |  |
+| `datastores` | NestedDatastore[] | No |  |
 | `description` | string | Yes |  |
 | `entityAsyncStatus` | any | No |  |
 | `firmware` | any | No |  |
@@ -34,6 +35,7 @@
 | `video_type` | string | No |  |
 | `vm_disks` | NestedContentLibraryVmTemplateDisk[] | No |  |
 | `vm_nics` | NestedContentLibraryVmTemplateNic[] | No |  |
+| `vm_template_configs` | NestedVmTemplateConfig[] | No |  |
 | `vm_template_uuids` | string[] | Yes |  |
 | `vm_templates` | NestedVmTemplate[] | No |  |
 | `win_opt` | boolean | No |  |

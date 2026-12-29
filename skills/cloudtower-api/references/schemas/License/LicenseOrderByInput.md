@@ -4,6 +4,8 @@
 
 ## Values
 
+- `bundle_type_ASC`
+- `bundle_type_DESC`
 - `expire_date_ASC`
 - `expire_date_DESC`
 - `id_ASC`

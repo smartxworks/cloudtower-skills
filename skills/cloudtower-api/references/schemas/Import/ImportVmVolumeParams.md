@@ -6,6 +6,8 @@
 
 | Field | Type | Required | Description |
 |-------|------|----------|-------------|
+| `provision_policy` | [VmVolumeProvisionPolicy](VmVolumeProvisionPolicy.md) | No |  |
+| `storage_config` | [StorageConfig](StorageConfig.md) | No |  |
 | `upload_task_id` | string | Yes |  |
 | `name` | string | Yes |  |
 | `elf_ec_storage_policy` | object | No |  |

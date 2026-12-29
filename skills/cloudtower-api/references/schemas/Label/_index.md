@@ -8,7 +8,7 @@
 | [Label](Label.md) | object |  |
 | [LabelCreationParams](LabelCreationParams.md) | object |  |
 | [LabelUpdationParams](LabelUpdationParams.md) | object |  |
+| [LabelOrderByInput](LabelOrderByInput.md) | enum |  |
 | [LabelDeletionParams](LabelDeletionParams.md) | object |  |
 | [LabelGroup](LabelGroup.md) | object |  |
-| [LabelOrderByInput](LabelOrderByInput.md) | enum |  |
 | [LabelConnection](LabelConnection.md) | object |  |

@@ -54,6 +54,40 @@
 | `inbound` | boolean | No |  |
 | `inbound_not` | boolean | No |  |
 | `iscsi_lun` | any | No |  |
+| `last_out_of_sync_at` | string | No |  |
+| `last_out_of_sync_at_gt` | string | No |  |
+| `last_out_of_sync_at_gte` | string | No |  |
+| `last_out_of_sync_at_in` | string[] | No |  |
+| `last_out_of_sync_at_lt` | string | No |  |
+| `last_out_of_sync_at_lte` | string | No |  |
+| `last_out_of_sync_at_not` | string | No |  |
+| `last_out_of_sync_at_not_in` | string[] | No |  |
+| `last_out_of_sync_reason` | string | No |  |
+| `last_out_of_sync_reason_contains` | string | No |  |
+| `last_out_of_sync_reason_ends_with` | string | No |  |
+| `last_out_of_sync_reason_gt` | string | No |  |
+| `last_out_of_sync_reason_gte` | string | No |  |
+| `last_out_of_sync_reason_in` | string[] | No |  |
+| `last_out_of_sync_reason_lt` | string | No |  |
+| `last_out_of_sync_reason_lte` | string | No |  |
+| `last_out_of_sync_reason_not` | string | No |  |
+| `last_out_of_sync_reason_not_contains` | string | No |  |
+| `last_out_of_sync_reason_not_ends_with` | string | No |  |
+| `last_out_of_sync_reason_not_in` | string[] | No |  |
+| `last_out_of_sync_reason_not_starts_with` | string | No |  |
+| `last_out_of_sync_reason_starts_with` | string | No |  |
+| `last_synced_at` | string | No |  |
+| `last_synced_at_gt` | string | No |  |
+| `last_synced_at_gte` | string | No |  |
+| `last_synced_at_in` | string[] | No |  |
+| `last_synced_at_lt` | string | No |  |
+| `last_synced_at_lte` | string | No |  |
+| `last_synced_at_not` | string | No |  |
+| `last_synced_at_not_in` | string[] | No |  |
+| `method` | any | No |  |
+| `method_in` | ReplicationMethod[] | No |  |
+| `method_not` | any | No |  |
+| `method_not_in` | ReplicationMethod[] | No |  |
 | `origin_iscsi_lun` | any | No |  |
 | `origin_vm` | any | No |  |
 | `origin_vm_cluster_local_id` | string | No |  |
@@ -145,6 +179,14 @@
 | `replication_target_executions_every` | any | No |  |
 | `replication_target_executions_none` | any | No |  |
 | `replication_target_executions_some` | any | No |  |
+| `resource_version` | integer (int32) | No |  |
+| `resource_version_gt` | integer (int32) | No |  |
+| `resource_version_gte` | integer (int32) | No |  |
+| `resource_version_in` | integer[] | No |  |
+| `resource_version_lt` | integer (int32) | No |  |
+| `resource_version_lte` | integer (int32) | No |  |
+| `resource_version_not` | integer (int32) | No |  |
+| `resource_version_not_in` | integer[] | No |  |
 | `restore_points_every` | any | No |  |
 | `restore_points_none` | any | No |  |
 | `restore_points_some` | any | No |  |
@@ -152,6 +194,15 @@
 | `state_in` | ReplicaVmState[] | No |  |
 | `state_not` | any | No |  |
 | `state_not_in` | ReplicaVmState[] | No |  |
+| `sync_replication_object_status` | any | No |  |
+| `sync_replication_object_status_in` | SyncReplicationObjectStatus[] | No |  |
+| `sync_replication_object_status_not` | any | No |  |
+| `sync_replication_object_status_not_in` | SyncReplicationObjectStatus[] | No |  |
+| `sync_replication_plan` | any | No |  |
+| `sync_replication_status` | any | No |  |
+| `sync_replication_status_in` | SyncReplicationStatus[] | No |  |
+| `sync_replication_status_not` | any | No |  |
+| `sync_replication_status_not_in` | SyncReplicationStatus[] | No |  |
 | `targets_deletable` | boolean | No |  |
 | `targets_deletable_not` | boolean | No |  |
 | `type` | any | No |  |

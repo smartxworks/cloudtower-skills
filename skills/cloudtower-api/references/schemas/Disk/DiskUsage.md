@@ -9,3 +9,4 @@
 - `CACHE_AND_META`
 - `DATA`
 - `DATA_AND_META`
+- `UNKNOWN`

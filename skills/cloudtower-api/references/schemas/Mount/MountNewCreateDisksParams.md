@@ -6,6 +6,7 @@
 
 | Field | Type | Required | Description |
 |-------|------|----------|-------------|
+| `storage_config` | [StorageConfig](StorageConfig.md) | No |  |
 | `max_bandwidth_policy` | [VmDiskIoRestrictType](VmDiskIoRestrictType.md) | No |  |
 | `max_bandwidth_unit` | [BPSUnit](BPSUnit.md) | No |  |
 | `max_bandwidth` | integer (int64) | No |  |
@@ -24,6 +25,7 @@
 | Field | Type | Required | Description |
 |-------|------|----------|-------------|
 | `resident_in_cache` | boolean | No |  |
+| `provision_policy` | [VmVolumeProvisionPolicy](VmVolumeProvisionPolicy.md) | No |  |
 | `elf_ec_storage_policy` | object | No |  |
 | `elf_replica_storage_policy` | [VmVolumeElfStoragePolicyType](VmVolumeElfStoragePolicyType.md) | No |  |
 | `elf_storage_policy` | [VmVolumeElfStoragePolicyType](VmVolumeElfStoragePolicyType.md) | No |  |

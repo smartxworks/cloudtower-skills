@@ -15,5 +15,6 @@
 
 | Field | Type | Required | Description |
 |-------|------|----------|-------------|
-| `name` | string | Yes |  |
+| `parent_id` | string | No |  |
+| `name` | string | No |  |
 

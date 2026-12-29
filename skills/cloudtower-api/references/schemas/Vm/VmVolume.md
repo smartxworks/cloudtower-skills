@@ -25,9 +25,11 @@
 | `mounting` | boolean | Yes |  |
 | `name` | string | Yes |  |
 | `path` | string | Yes |  |
+| `provision_policy` | string | No |  |
 | `resident_in_cache` | boolean | No |  |
 | `sharing` | boolean | Yes |  |
 | `size` | integer (int64) | Yes |  |
+| `storage_cluster_config` | any | No |  |
 | `type` | any | No |  |
 | `unique_logical_size` | number (double) | No |  |
 | `unique_size` | integer (int64) | No |  |
